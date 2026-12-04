@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>Tema Lagrange</title>
+		<description>Sitio Jekyll utilizando el tema Lagrange</description>
+		<link></link>
+		<atom:link href="/rss-feed.xml" rel="self" type="application/rss+xml" />
+		
+			<item>
+				<title>Importar tema</title>
+				
+					<dc:creator>Nerea Jiménez</dc:creator>
+				
+				
+					<description>&lt;p&gt;Para personalizar este sitio web Jekyll, he hecho un &lt;em&gt;fork&lt;/em&gt; al repositorio del tema Lagrange.&lt;br /&gt;
+He modificado sus archivos para poder adaptarlo a mis datos y que sea lo más similar a lo realizado en la actividad21-1A
+&lt;img src=&quot;/actividad21-2A/assets/img/lagrange.jpg&quot; alt=&quot;Fork del tema en GitHub&quot; /&gt;&lt;/p&gt;
+</description>
+				
+				<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+				<link>https://nereajimenezgrueira.github.io/tema-lagrange</link>
+				<guid isPermaLink="true">https://nereajimenezgrueira.github.io/tema-lagrange</guid>
+			</item>
+		
+			<item>
+				<title>Personalizar sitios web</title>
+				
+					<dc:creator>Nerea Jiménez</dc:creator>
+				
+				
+					<description>&lt;p&gt;Para personalizar un sitio web, la mejor manera de hacerlo es usando temas.&lt;br /&gt;
+Todos los temas son de código abierto, ya que se pueden descargar, normalmente desde GitHub, para poder usarlos.&lt;/p&gt;
+</description>
+				
+				<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+				<link>https://nereajimenezgrueira.github.io/importar-temas-jekyll</link>
+				<guid isPermaLink="true">https://nereajimenezgrueira.github.io/importar-temas-jekyll</guid>
+			</item>
+		
+			<item>
+				<title>Apache frente a Nginx</title>
+				
+					<dc:creator>Nerea Jiménez</dc:creator>
+				
+				
+					<description>&lt;p&gt;Comparamos los dos servidores web más usados en Linux.&lt;/p&gt;
+</description>
+				
+				<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+				<link>https://nereajimenezgrueira.github.io/apache-frente-a-nginx</link>
+				<guid isPermaLink="true">https://nereajimenezgrueira.github.io/apache-frente-a-nginx</guid>
+			</item>
+		
+	</channel>
+</rss>

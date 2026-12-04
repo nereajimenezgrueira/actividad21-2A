@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://nereajimenezgrueira.github.io/actividad21-2A/feed.xml" rel="self" type="application/atom+xml" /><link href="https://nereajimenezgrueira.github.io/actividad21-2A/" rel="alternate" type="text/html" /><updated>2026-12-04T12:46:48+00:00</updated><id>https://nereajimenezgrueira.github.io/actividad21-2A/feed.xml</id><title type="html">Tema Lagrange</title><subtitle>Sitio Jekyll utilizando el tema Lagrange</subtitle><author><name>Nerea Jiménez</name></author><entry><title type="html">Apache frente a Nginx</title><link href="https://nereajimenezgrueira.github.io/actividad21-2A/apache-frente-a-nginx" rel="alternate" type="text/html" title="Apache frente a Nginx" /><published>2026-12-04T00:00:00+00:00</published><updated>2026-12-04T00:00:00+00:00</updated><id>https://nereajimenezgrueira.github.io/actividad21-2A/apache-frente-a-nginx</id><content type="html" xml:base="https://nereajimenezgrueira.github.io/actividad21-2A/apache-frente-a-nginx"><![CDATA[<p>Comparamos los dos servidores web más usados en Linux.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Característica</th>
+      <th>Apache</th>
+      <th>Nginx</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Modelo</td>
+      <td>Procesos / hilos (MPM)</td>
+      <td>Eventos, asíncrono</td>
+    </tr>
+    <tr>
+      <td>Configuración</td>
+      <td><code class="language-plaintext highlighter-rouge">.htaccess</code> por carpeta</td>
+      <td>Centralizada</td>
+    </tr>
+    <tr>
+      <td>Contenido estático</td>
+      <td>Bueno</td>
+      <td>Muy eficiente</td>
+    </tr>
+  </tbody>
+</table>]]></content><author><name>Nerea Jiménez</name></author><category term="journal" /><category term="apache" /><category term="nginx" /><summary type="html"><![CDATA[Comparamos los dos servidores web más usados en Linux.]]></summary></entry><entry><title type="html">Personalizar sitios web</title><link href="https://nereajimenezgrueira.github.io/actividad21-2A/importar-temas-jekyll" rel="alternate" type="text/html" title="Personalizar sitios web" /><published>2026-12-04T00:00:00+00:00</published><updated>2026-12-04T00:00:00+00:00</updated><id>https://nereajimenezgrueira.github.io/actividad21-2A/importar-temas-jekyll</id><content type="html" xml:base="https://nereajimenezgrueira.github.io/actividad21-2A/importar-temas-jekyll"><![CDATA[<p>Para personalizar un sitio web, la mejor manera de hacerlo es usando temas.<br />
+Todos los temas son de código abierto, ya que se pueden descargar, normalmente desde GitHub, para poder usarlos.</p>
+
+<p>Existem tres maneras de importar el tema al repositorio:</p>
+<ul>
+  <li>Usando un “starter” que genera el repositorio de manera automática a partir de una plantilla y clonarlo en el repositorio local.</li>
+  <li>Haciendo un <em>fork</em> al repositorio original del tema.</li>
+</ul>
+
+<p><img src="/actividad21-2A/assets/img/forkTema.jpg" alt="Fork del tema en GitHub" /></p>
+
+<p>Más texto.</p>
+<ul>
+  <li>También se puede descargar en local en un archivo .ZIP, descomprimirlo en una carpeta local y convertirlo en un repositorio con
+    <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git init
+</code></pre></div>    </div>
+  </li>
+</ul>]]></content><author><name>Nerea Jiménez</name></author><category term="journal" /><category term="themes" /><category term="jekyll" /><summary type="html"><![CDATA[Para personalizar un sitio web, la mejor manera de hacerlo es usando temas. Todos los temas son de código abierto, ya que se pueden descargar, normalmente desde GitHub, para poder usarlos.]]></summary></entry><entry><title type="html">Importar tema</title><link href="https://nereajimenezgrueira.github.io/actividad21-2A/tema-lagrange" rel="alternate" type="text/html" title="Importar tema" /><published>2026-12-04T00:00:00+00:00</published><updated>2026-12-04T00:00:00+00:00</updated><id>https://nereajimenezgrueira.github.io/actividad21-2A/tema-lagrange</id><content type="html" xml:base="https://nereajimenezgrueira.github.io/actividad21-2A/tema-lagrange"><![CDATA[<p>Para personalizar este sitio web Jekyll, he hecho un <em>fork</em> al repositorio del tema Lagrange.<br />
+He modificado sus archivos para poder adaptarlo a mis datos y que sea lo más similar a lo realizado en la actividad21-1A
+<img src="/actividad21-2A/assets/img/lagrange.jpg" alt="Fork del tema en GitHub" /></p>
+
+<p><img src="/actividad21-2A/assets/img/about.jpg" alt="Fork del tema en GitHub" /></p>]]></content><author><name>Nerea Jiménez</name></author><category term="journal" /><category term="themes" /><category term="jekyll" /><summary type="html"><![CDATA[Para personalizar este sitio web Jekyll, he hecho un fork al repositorio del tema Lagrange. He modificado sus archivos para poder adaptarlo a mis datos y que sea lo más similar a lo realizado en la actividad21-1A]]></summary></entry></feed>
