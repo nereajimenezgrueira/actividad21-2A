@@ -1,3 +1,6 @@
+baseurl: "/actividad21-2A"
+url: "https://nereajimenezgrueira.github.io"
+
 # Site Build Settings
 
 # Jekyll-paginate-v2 configuration
@@ -20,9 +23,9 @@ permalink:           /:title
 plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
 
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
-title:		           'Lagrange'
-description:	       'a minimalist Jekyll theme'
-author:              'Paul Le'
+title:		           'Tema Lagrange'
+description:	       'Sitio Jekyll utilizando el tema Lagrange'
+author:              'Nerea Jiménez'
 
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
 #feed:
