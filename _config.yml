@@ -4,6 +4,7 @@ exclude:
   - docs
   - vendor
 # Site Build Settings
+# Esto es un comentario
 
 # Jekyll-paginate-v2 configuration
 #  pagination:
