@@ -1,6 +1,8 @@
 baseurl: "/actividad21-2A"
 url: "https://nereajimenezgrueira.github.io"
-
+exclude:
+  - docs
+  - vendor
 # Site Build Settings
 
 # Jekyll-paginate-v2 configuration
