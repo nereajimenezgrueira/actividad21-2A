@@ -1,5 +1,5 @@
 baseurl: "/actividad21-2A"
-url: "https://nereajimenezgrueira.github.io"
+url: "https://nereajimenezgrueira.github.io/"
 exclude:
   - docs
   - vendor
