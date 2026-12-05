@@ -3,10 +3,6 @@ url: "https://nereajimenezgrueira.github.io"
 exclude:
   - docs
   - vendor
-  - README.md
-  - LICENSE.md
-  - amplify.yml
-  - _config-aws.yml
 # Site Build Settings
 # Esto es un comentario
 
