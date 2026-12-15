@@ -2,6 +2,7 @@ baseurl: "/actividad21-2A"
 url: "https://nereajimenezgrueira.github.io"
 exclude:
   - docs
+  - entrega2B/
   - vendor
 # Site Build Settings
 # Esto es un comentario

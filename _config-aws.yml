@@ -3,6 +3,7 @@ url: ""
 destination: _site
 exclude:
   - docs
+  - entrega2B/
   - vendor
   - README.md
   - LICENSE.md
